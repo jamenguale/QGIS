@@ -1,4 +1,4 @@
-# .vim
+# vhostx
 
 基本的に自分が使うことしか考えてないし普段の環境(~~Arch Linux~~NixOS)以外で動かすことも想定していないので他の環境に持っていっても動かない可能性がある
 
@@ -16,8 +16,8 @@
 # 導入方法(例)
 
 ```sh
-git clone https://github.com/kuuote/dotvim ~/dotvim
-ln -s ~/dotvim ~/.vim
+git clone https://github.com/kuuote/vhostx ~/vhostx
+ln -s ~/vhostx ~/.vim
 ln -s ~/.vim ~/.config/nvim
 ```
 
